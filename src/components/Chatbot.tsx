@@ -133,9 +133,9 @@ export default function Chatbot() {
 
                                 {/* Recommendations */}
                                 {msg.recommendations && msg.recommendations.length > 0 && (
-                                    <div className="mt-4 flex gap-3 w-[calc(100%-2.75rem)] ml-11 overflow-x-auto pb-4 snap-x snap-mandatory" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
+                                    <div className="mt-4 flex flex-col gap-3 w-full pl-11 pr-2">
                                         {msg.recommendations.map((rec, idx) => rec.webtoon ? (
-                                            <div key={idx} className="shrink-0 w-64 bg-gray-900 border border-gray-800 rounded-xl overflow-hidden shadow-lg p-3 group snap-start">
+                                            <div key={idx} className="bg-gray-900 border border-gray-800 rounded-xl overflow-hidden shadow-lg p-3 group">
                                                 <div className="flex gap-3 mb-3">
                                                     <img src={rec.webtoon.thumbnail} className="w-16 h-24 object-cover rounded-lg shrink-0" alt="thumb" />
                                                     <div className="flex-1 min-w-0 flex flex-col justify-center">
